@@ -1,0 +1,15 @@
+SELECT *
+FROM students
+WHERE email IS NULL OR email = '';
+
+SELECT *
+FROM students
+WHERE email IS NOT NULL AND email <> '';
+
+SELECT *
+FROM students
+WHERE full_name LIKE 'Ng%';
+
+SELECT *
+FROM students
+WHERE NOT gender = 'Nam';
